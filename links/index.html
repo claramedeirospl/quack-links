@@ -20,6 +20,8 @@ h1{font-family:'Lilita One',Impact,sans-serif;font-weight:400;font-size:2.4rem;l
 .links{display:flex;flex-direction:column;gap:12px}
 .btn{display:block;padding:17px 18px;border-radius:16px;text-decoration:none;font-weight:800;font-size:1.05rem;color:var(--cream);border:2px solid rgba(255,246,232,.35);background:rgba(255,255,255,.06);transition:transform .15s,background .15s}
 .btn:hover{background:rgba(255,255,255,.14)}.btn:active{transform:scale(.98)}
+.btn:active,.btn.clicked{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.btn.main:active,.btn.main.clicked{background:#c96f0a;border-color:#c96f0a;color:var(--cream)}
 .btn:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
 .btn.main{background:var(--orange);border-color:var(--orange);color:var(--ink);font-size:1.2rem;padding:20px 18px}
 .btn.main:hover{background:#ffa03d}
@@ -40,4 +42,9 @@ h1{font-family:'Lilita One',Impact,sans-serif;font-weight:400;font-size:2.4rem;l
 <p class="addr">Rua Horácio Nóbrega, 388<br>Belo Horizonte, Patos/PB</p>
 </main>
 <div class="zig" aria-hidden="true"></div>
+<script>
+document.addEventListener('touchstart',function(){},true);
+document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('click',function(){b.classList.add('clicked')})});
+window.addEventListener('pageshow',function(){document.querySelectorAll('.btn.clicked').forEach(function(b){b.classList.remove('clicked')})});
+</script>
 </body></html>
