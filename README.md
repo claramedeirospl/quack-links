@@ -1,11 +1,11 @@
-# Quack Empório – Página de links
+# Quack Empório – site
 
-Página de links (estilo Linktree) da hamburgueria Quack Empório, Patos/PB.
-Arquivo único (`index.html`), sem build e sem dependências além da fonte do Google Fonts.
+- `/links/` – página de links (bio do Instagram): `links/index.html`
+- `/` – por enquanto redireciona para `/links/`. Quando o site de pedidos existir, substitua o `index.html` da raiz.
 
-## Antes de publicar
-- Trocar `55DDDNUMERO` pelo número do WhatsApp (formato `55` + DDD + número).
+## Antes de divulgar
+- Trocar `55DDDNUMERO` em `links/index.html` pelo WhatsApp (`55` + DDD + número).
 - Conferir o link completo do pedido no Anota AI.
 
-## Publicar
-Funciona em GitHub Pages, Netlify ou Cloudflare Pages: basta apontar para a raiz do repositório.
+## Hospedagem
+Netlify ou Cloudflare Pages, sem build, publicando a raiz do repositório.
